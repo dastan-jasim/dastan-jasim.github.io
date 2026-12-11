@@ -81,18 +81,19 @@ Examines Kurdish language technologies as a case of AI governance without a stat
 
 **Weltpolitik: Internationale Beziehungen global gedacht** · Sciences Po, Campus de Nancy · from 09/2026
 
-**University Teaching & Public Training** · GIGA Hamburg · 2020–2024
+**Independent University Teaching & Public Training** · Various institutions · 2020–2024
 
 ---
 
 ## Selected Talks & Panels
 
 * *Kurdish Resistance between Iran and Syria*, University of Cambridge (2026)
-* *Tension between Anti-Semitism and Racism*, Anne Frank Educational Centre (2024)
-* *The Ongoing Genocide*, De Balie – Amsterdam (2024)
-* *Afrin: Trapped Between Empires*, De Balie – Amsterdam (2023)
-* *USCIRF Hearing on Freedom of Religion or Belief in Syria*, Washington, DC (2022)
-* *Urban Governance, Social Inclusion and Fragility in MENA*, World Bank / UNDP (2022)
+* [*In Solidarity with the Women on the Streets: Feminist Foreign Policy Demands towards Iran*](https://www.youtube.com/watch?v=YgAcy_Sl2Jw) (2022)
+* [*Tension between Anti-Semitism and Racism*](https://www.youtube.com/watch?v=-OEw3FeoJcw), Anne Frank Educational Centre (2024)
+* [*The Ongoing Genocide*](https://www.youtube.com/watch?v=uXUcCYEUbhY), De Balie – Amsterdam (2021)
+* [*Afrin: Trapped Between Empires*](https://www.youtube.com/watch?v=bruDrrd6wPQ), De Balie – Amsterdam (2023)
+* [*USCIRF Hearing on Freedom of Religion or Belief in Syria*](https://www.youtube.com/watch?v=CM29u1x5mr8), Washington, DC (2022)
+* [*Urban Governance, Social Inclusion and Fragility in MENA*](https://www.youtube.com/watch?v=oWbTe2Z-rDU), World Bank / UNDP (2022)
 
 ---
 
