@@ -8,6 +8,10 @@ on:
       - 'talkmap.ipynb'
       - '.github/workflows/scrape_talks.yml'
 
+concurrency:
+  group: scrape-talk-locations
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
